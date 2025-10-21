@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+
+	<PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!--
+      Displays error on console in addition to the log file. Note that this feature comes with a performance impact.
+      For more information, visit https://learn.microsoft.com/dotnet/core/testing/unit-testing-platform-integration-dotnet-test#show-failure-per-test
+      -->
+    <TestingPlatformShowTestsFailure>true</TestingPlatformShowTestsFailure>
+  </PropertyGroup>
+
+  <ItemGroup>
+
+	
+		  <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+		  <PackageReference Include="Microsoft.AspNetCore.Mvc.ViewFeatures" Version="2.3.0" />
+		  <PackageReference Include="Microsoft.AspNetCore.Mvc.Abstractions" Version="2.3.0" />
+		  <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.10" />
+		  <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.7.2" />
+		  <PackageReference Include="MSTest.TestAdapter" Version="3.1.5" />
+		  <PackageReference Include="MSTest.TestFramework" Version="3.1.5" />
+		  <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.10" />
+	
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Progpoep2">
+      <HintPath>..\Progpoep2\bin\Debug\net9.0\Progpoep2.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
